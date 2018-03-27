@@ -32,6 +32,8 @@ Run the install command:
 $ jec glasscat-install
 ```
 
+At the end of the install process, you should see the following logs:
+
 ```bash
       _   _____    ____      ____   _       ___
      | | | ____|  / ___|    / ___| | |     |_ _|
