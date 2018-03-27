@@ -15,7 +15,7 @@ Check whether JEC CLI has been installed successfully:
 $ jec version
 ```
 
-JEC CLI is now available everyxhere from your development environment.
+JEC CLI is now available everywhere from your development environment.
 
 ## Create a new GlassCat server
 
