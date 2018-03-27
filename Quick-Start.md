@@ -32,6 +32,38 @@ Run the install command:
 $ jec glasscat-install
 ```
 
+```bash
+      _   _____    ____      ____   _       ___
+     | | | ____|  / ___|    / ___| | |     |_ _|
+  _  | | |  _|   | |       | |     | |      | |
+ | |_| | | |___  | |___    | |___  | |___   | |
+  \___/  |_____|  \____|    \____| |_____| |___|
+
+Installing GlassCat 0.1.4.
+  download https://registry.npmjs.org/jec-glasscat/-/jec-glasscat-0.1.4.tgz
+  extract jec-glasscat-0.1.4.tgz
+  remove C:\Users\ActionScript\Desktop\temp\jec-glasscat
+Installing packages for tooling via npm.
+  compile compiling TypeScript files
+  build creating server directories
+  build copying config files
+  build copying core directories
+  build installing packages for admin console via npm
+  build installed packages for admin console via npm
+Installed packages for tooling via npm.
+Removing temporary files.
+  remove C:\Users\ActionScript\Desktop\temp\tsconfig.json
+  remove C:\Users\ActionScript\Desktop\temp\package.json
+  remove C:\Users\ActionScript\Desktop\temp\Gruntfile.js
+  remove C:\Users\ActionScript\Desktop\temp\.npmignore
+  remove C:\Users\ActionScript\Desktop\temp\.editorconfig
+  remove C:\Users\ActionScript\Desktop\temp\juta
+  remove C:\Users\ActionScript\Desktop\temp\test
+  remove C:\Users\ActionScript\Desktop\temp\src
+  remove C:\Users\ActionScript\Desktop\temp\.tscache
+Server successfully installed.
+```
+
 Start the server in DEV mode:
 
 ```bash
