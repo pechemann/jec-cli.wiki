@@ -44,7 +44,7 @@ At the end of the install process, you should see the following logs:
 Installing GlassCat 0.1.4.
   download https://registry.npmjs.org/jec-glasscat/-/jec-glasscat-0.1.4.tgz
   extract jec-glasscat-0.1.4.tgz
-  remove C:\Users\Desktop\glasscat-test
+  remove C:\Users\Desktop\jec-glasscat
 Installing packages for tooling via npm.
   compile compiling TypeScript files
   build creating server directories
