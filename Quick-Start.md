@@ -22,8 +22,8 @@ JEC CLI is now available everywhere from your development environment.
 Create a new empty folder and move into it:
 
 ```bash
-$ mkdir classcat-test
-$ cd classcat-test
+$ mkdir glasscat-test
+$ cd glasscat-test
 ```
 
 Run the install command:
@@ -44,7 +44,7 @@ At the end of the install process, you should see the following logs:
 Installing GlassCat 0.1.4.
   download https://registry.npmjs.org/jec-glasscat/-/jec-glasscat-0.1.4.tgz
   extract jec-glasscat-0.1.4.tgz
-  remove C:\Users\ActionScript\Desktop\temp\jec-glasscat
+  remove C:\Users\Desktop\glasscat-test
 Installing packages for tooling via npm.
   compile compiling TypeScript files
   build creating server directories
@@ -54,15 +54,15 @@ Installing packages for tooling via npm.
   build installed packages for admin console via npm
 Installed packages for tooling via npm.
 Removing temporary files.
-  remove C:\Users\ActionScript\Desktop\temp\tsconfig.json
-  remove C:\Users\ActionScript\Desktop\temp\package.json
-  remove C:\Users\ActionScript\Desktop\temp\Gruntfile.js
-  remove C:\Users\ActionScript\Desktop\temp\.npmignore
-  remove C:\Users\ActionScript\Desktop\temp\.editorconfig
-  remove C:\Users\ActionScript\Desktop\temp\juta
-  remove C:\Users\ActionScript\Desktop\temp\test
-  remove C:\Users\ActionScript\Desktop\temp\src
-  remove C:\Users\ActionScript\Desktop\temp\.tscache
+  remove C:\Users\Desktop\glasscat-test\tsconfig.json
+  remove C:\Users\Desktop\glasscat-test\package.json
+  remove C:\Users\Desktop\glasscat-test\Gruntfile.js
+  remove C:\Users\Desktop\glasscat-test\.npmignore
+  remove C:\Users\Desktop\glasscat-test\.editorconfig
+  remove C:\Users\Desktop\glasscat-test\juta
+  remove C:\Users\Desktop\glasscat-test\test
+  remove C:\Users\Desktop\glasscat-test\src
+  remove C:\Users\Desktop\glasscat-test\.tscache
 Server successfully installed.
 ```
 
