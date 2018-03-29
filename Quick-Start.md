@@ -66,7 +66,7 @@ Removing temporary files.
 Server successfully installed.
 ```
 
-Now, you can run the server in DEV mode:
+Then, you can run the server in DEV mode:
 
 ```bash
 $ glasscat start
