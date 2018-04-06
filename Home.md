@@ -5,7 +5,7 @@ Welcome to the jec-cli wiki!
 
 ## JEC commands
 
-* `VERSION`
+* [`VERSION`](./JEC-VERSION-Command)
 * `HELP`
 * `GLASSCAT-INSTALL`
 * `CREATE-BOOTSTRAP`
