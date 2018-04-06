@@ -1,1 +1,1 @@
-JEC-VERSION Command
+JEC VERSION Command
