@@ -5,4 +5,10 @@ Welcome to the jec-cli wiki!
 
 ## JEC commands
 
+* `VERSION`
+* `HELP`
+* `GLASSCAT-INSTALL`
+* `CREATE-BOOTSTRAP`
+* `CREATE-JSLET`
+
 ## GlassCat commands
